@@ -1,0 +1,1 @@
+# Trabalho-pratico-AM-Series-Temporais
